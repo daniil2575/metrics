@@ -1,0 +1,7 @@
+version: "3.8"
+
+services:
+  metrics:
+    build: .
+    container_name: metrics-demo
+    command: python main.py
